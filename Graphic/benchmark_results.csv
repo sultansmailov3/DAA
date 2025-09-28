@@ -1,0 +1,11 @@
+n,algorithm,time_ms
+100,HeapSort,0
+100,SelectionSort,0
+1000,HeapSort,0
+1000,SelectionSort,2
+5000,HeapSort,0
+5000,SelectionSort,17
+10000,HeapSort,1
+10000,SelectionSort,9
+20000,HeapSort,2
+20000,SelectionSort,27
